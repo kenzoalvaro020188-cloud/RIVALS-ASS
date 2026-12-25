@@ -1,0 +1,10 @@
+# Rivals-ASS DDoS LAB
+# Tidak ada dependensi pihak ketiga — seluruh fitur dibuat hanya dengan
+# Python 3 standard library (http.client, http.server, threading, socket,
+# ssl, ipaddress, json, html, argparse, dll).
+#
+# Instalasi (opsional, tidak ada paket yang akan ter-download):
+#   pip install -r requirements.txt
+#
+# Persyaratan satu-satunya: Python 3.8 atau lebih baru, tersedia di
+# Kali Linux maupun Windows.
